@@ -7,7 +7,7 @@ The SuperHub 3's API is designed in an SNMP-compatible way, using OIDs under Arr
 
 ## Notes
 - The SuperHub 3 only utilises GET requests to complete operations
-- Invalid parameters will result in erroneus HTTP status responses, alongside immature remarks in the HTTP header
+- Invalid parameters will result in erroneus HTTP status responses, alongside immature remarks from the firmware writers in the HTTP header
 
 
 # Authentication
