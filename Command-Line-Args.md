@@ -1,16 +1,16 @@
 # Command Line Arguments
 *Authentication*
-
 - [Password](#Password)
 
 *Functions*
-
-- [A](#A)
-- [A](#A)
+- [Client List](#Client%20List)
+- [WLAN](#WLAN)
 
 *Other*
-- [A](#A)
-- [A](#A)
+- [Format Output](#Format%20Output)
+- [Verbose Mode](#Verbose%20Mode)
+- [Silent Mode](#Silent%20Mode)
+
 
 ## Authentication
 ### Password
