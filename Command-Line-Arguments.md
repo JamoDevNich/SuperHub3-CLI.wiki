@@ -20,7 +20,7 @@ The Password option allows you to specify the password for your SuperHub 3, skip
 
 
 ## Functions
-**Some functions may change settings on your router. See the Functions documentation for more information.**
+**Some functions may change settings on your router. See the [Functions documentation](./Functions-Documentation#wlan) for more information.**
 
 ### Client List
 ```
