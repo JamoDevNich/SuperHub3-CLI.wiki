@@ -19,6 +19,6 @@ The WLAN selection allows you to toggle both your Private and Guest WLAN network
 
 This function changes user-configured Guest WLAN settings on your router when toggled on. The Guest network is created with a default SSID `VM_Guest` and password `Ch4ngeP4ssword987Ple4se` which can easily be changed in the script on line 19. These are set because the firmware is written in a way where it depends on the Web GUI to generate a password (using a JS-based generator) for the Guest WLAN every time it is toggled on. I will be working on a better implementation of this, likely allowing the password to be set within the utility.
 
-There are more configurable settings that are not presented to the user when configuring the Guest WLAN, such as the ability to independently activate 2.4GHz or 5GHz, and setting different security modes. These are covered in the OIDs wiki.
+There are more configurable settings that are not presented to the user when configuring the Guest WLAN, such as the ability to independently activate 2.4GHz or 5GHz, and setting different security modes. These are covered in the OIDs documentation.
 
 ![Image showing Guest WLAN toggling](https://i.imgur.com/xPNkUBS.png)
