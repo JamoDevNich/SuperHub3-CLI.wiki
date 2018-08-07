@@ -20,9 +20,6 @@ Using the previous information, we should now be able to log into the router. If
 ```
 eyAidW5pcXVlIjoiR0NWUHBFTWUiLCAiZmFtaWx5IjoiODUyIiwgIm1vZGVsbmFtZSI6IlRHMjQ5MkxHLTg1IiwgIm5hbWUiOiJhZG1pbiIsICJ0ZWNoIjpmYWxzZSwgIm1vY2EiOjAsICJ3aWZpIjo1LCAiY29uVHlwZSI6IkxBTiIsICJnd1dhbiI6ImYiLCAiRGVmUGFzc3dkQ2hhbmdlZCI6Ik5PIiB9
 ```
-This encoded response needs to be written to a cookie called 'credential', which along with the nonce created earlier, will be used to verify your login throughout the session. It's worth noting that the response is actually a Base64 encoded string -
-```
-{ "unique":"GCVPpEMe", "family":"852", "modelname":"TG2492LG-85", "name":"admin", "tech":false, "moca":0, "wifi":5, "conType":"LAN", "gwWan":"f", "DefPasswdChanged":"NO" }
-```
+This encoded response needs to be written to a cookie called 'credential', which along with the nonce created earlier, will be used to verify your login throughout the session. It's worth noting that the response data is actually a base64 encoded string - containing model information of your hub, an unique identifier and other miscellaneous information.
 
 # Not currently complete...
