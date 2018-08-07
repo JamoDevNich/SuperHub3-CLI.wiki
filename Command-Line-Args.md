@@ -1,6 +1,6 @@
 # Command Line Arguments
 *Authentication*
-- [Password](#Password)
+- [Password](#password)
 
 *Functions*
 - [Client List](#client-list)
