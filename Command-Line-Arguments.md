@@ -26,7 +26,7 @@ The Password option allows you to specify the password for your SuperHub 3, skip
 ```
 --clients, -c
 ```
-The Clients option allows you to quickly reveal your router's past and present clients, skipping the menu prompt. The output can be customised using the `--format` parameter, see below.
+The Clients option allows you to quickly reveal your router's past and present clients, skipping the menu prompt.
 
 
 ### WLAN
@@ -38,8 +38,6 @@ The WLAN option allows you to quickly toggle both your Private and Guest WLAN ne
 - `1` Turn on Private WLAN
 - `2` Turn off Guest WLAN
 - `3` Turn on Guest WLAN
-
-The output can be customised using the `--format` parameter, see below.
 
 
 
