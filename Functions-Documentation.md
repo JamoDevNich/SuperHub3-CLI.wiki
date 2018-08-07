@@ -8,7 +8,7 @@ This function does not use the same API as the 'Status Overview' page shown on t
 
 This function does not change any settings on your router.
 
-![Image showing Client List](https://i.imgur.com/6vEABbt.png)
+![Image showing Client List](https://i.imgur.com/L1low59.png)
 
 # WLAN
 The WLAN selection allows you to toggle both your Private and Guest WLAN networks. The supported parameters are:
