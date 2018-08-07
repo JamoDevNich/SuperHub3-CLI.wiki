@@ -1,4 +1,3 @@
-# Command Line Arguments
 *Authentication*
 - [Password](#password)
 
