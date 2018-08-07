@@ -3,13 +3,13 @@
 - [Password](#Password)
 
 *Functions*
-- [Client List](#Client%20List)
-- [WLAN](#WLAN)
+- [Client List](#client-list)
+- [WLAN](#wlan)
 
 *Other*
-- [Format Output](#Format%20Output)
-- [Verbose Mode](#Verbose%20Mode)
-- [Silent Mode](#Silent%20Mode)
+- [Format Output](#format-output)
+- [Verbose Mode](#verbose-mode)
+- [Silent Mode](#silent-mode)
 
 
 ## Authentication
