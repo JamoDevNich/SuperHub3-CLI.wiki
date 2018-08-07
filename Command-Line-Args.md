@@ -1,4 +1,16 @@
 # Command Line Arguments
+*Authentication*
+
+- [Password](#Password)
+
+*Functions*
+
+- [A](#A)
+- [A](#A)
+
+*Other*
+- [A](#A)
+- [A](#A)
 
 ## Authentication
 ### Password
