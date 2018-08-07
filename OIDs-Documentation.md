@@ -1,3 +1,7 @@
+- [Authentication](#authentication)
+  - [Introduction](#introduction)
+  - [Logging In](#logging-in)
+
 ## Preface
 The SuperHub 3's API is designed in an SNMP-compatible way, using OIDs under Arris Interactive LLC's `1.3.6.1.4.1.4115`. Unfortunately this OID isn't publicly documented in detail, so any information regarding it can only be discovered through reverse engineering.
 
@@ -5,10 +9,6 @@ The SuperHub 3's API is designed in an SNMP-compatible way, using OIDs under Arr
 - The SuperHub 3 only utilises GET requests to complete operations
 - Invalid parameters will result in erroneus HTTP status responses, alongside immature remarks in the HTTP header
 
-## Contents
-- [Authentication](#authentication)
-  - [Introduction](#introduction)
-  - [Logging In](#logging-in)
 
 # Authentication
 ## Introduction
