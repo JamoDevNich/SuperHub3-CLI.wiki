@@ -4,6 +4,7 @@
 *Functions*
 - [Client List](#client-list)
 - [WLAN](#wlan)
+- [Reboot](#reboot)
 
 *Other*
 - [Format Output](#format-output)
@@ -39,6 +40,12 @@ The WLAN option allows you to quickly toggle both your Private and Guest WLAN ne
 - `2` Turn off Guest WLAN
 - `3` Turn on Guest WLAN
 
+
+### Reboot
+```
+--reboot, -r
+```
+The Reboot option allows you to quickly reboot your router, skipping the menu prompt.
 
 
 ## Other
