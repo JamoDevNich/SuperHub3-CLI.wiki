@@ -1,5 +1,6 @@
 - [Client List](#client-list)
 - [WLAN](#wlan)
+- [Reboot](#reboot)
 
 # Client List
 The Clients selection reveals your router's past and present clients in an easily readable list form, separated by currently connected and disconnected devices.
@@ -22,3 +23,8 @@ This function changes user-configured Guest WLAN settings on your router when to
 There are more configurable settings that are not presented to the user when configuring the Guest WLAN, such as the ability to independently activate 2.4GHz or 5GHz, and setting different security modes. These are covered in the OIDs documentation.
 
 ![Image showing Guest WLAN toggling](https://i.imgur.com/xPNkUBS.png)
+
+# Reboot
+The Reboot menu option allows you to reboot your router without the need to log in to the clunky web interface.
+
+It queries two APIs, the latter of which confirms and initiates the reboot process. This function does not change any settings on your router.
