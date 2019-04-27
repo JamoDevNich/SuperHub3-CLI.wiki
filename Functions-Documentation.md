@@ -1,6 +1,7 @@
 - [Client List](#client-list)
 - [WLAN](#wlan)
 - [Reboot](#reboot)
+- [Diagnostic](#diagnostic)
 
 # Client List
 The Clients selection reveals your router's past and present clients in an easily readable list form, separated by currently connected and disconnected devices.
@@ -28,3 +29,8 @@ There are more configurable settings that are not presented to the user when con
 The Reboot menu option allows you to reboot your router without the need to log in to the clunky web interface.
 
 It queries two APIs, the latter of which confirms and initiates the reboot process. This function does not change any settings on your router.
+
+# Diagnostic
+The diagnostic option allows you to view more detailed information on the Hub, including the uptime, serial number, WAN IP, WAN IP lease time remaining, DNS servers and firmware version.
+
+Eight APIs are queried in total to retrieve this information, however this is done in a single request which significantly speeds up responsiveness. This does not change any settings on your router. 
